@@ -1,5 +1,6 @@
-# ?. New account creation, login, and guest/demo login (Due ???)
+# ?. New account creation, login, and guest/demo login (1 day  ???)
 * Users can login, log out
+
 
 # ?. Friending
 * Users can invite (via email) potential friends to the site.
@@ -19,6 +20,9 @@
 
 
 # ?. Bonus: Groups
+* Users will be able to create "groups" center around trips, rent, etc.
 
 
 # ?. Bonus: Fake “checkout”
+---
+
