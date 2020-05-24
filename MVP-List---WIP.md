@@ -1,33 +1,37 @@
-# 1. Heroku
-???
+## 1. Heroku (6/01/20, one day)
+* CleverBreak will be hosted on Heroku
 
-### ?. New account creation, login, and guest/demo login (1 day  ???)
+## 2. New account creation, login, and guest/demo login (6/02/20, two days)
+* Guest demo will require registration to the site
 * Login required to access key features of website
-* Users will be able to login/log out of website
+* Users are able to login/log out of website
 
-# ?. Friending
-* `Users` can invite (via email) potential friends to join the site.
-* `Users` can add and remove friends.
+## 3. Friending (6/04/20, two days)
+* `Users` can invite (via email) others to join the site
+* `Users` can add and remove `friends`
 
-# ?. Bills
-* `Users` can record an expense
-* Expenses include details covering purpose,
+# 4. Bills (6/06/20, two days)
+* `Users` can record expenses aka `bills` 
+* A `bill` at minimum includes details covering purpose, `User` responsibility and date drafted
 * Other `Users` can be credited or debited for expenses
 * Owe money to others
 
-
-# ?. Transaction History
+# 4. Transaction History (6/08/20, two days)
 * Keeps track of settled and unsettled expenses.
+* Individual transaction acts as snapshot of information added to `bill`
+* Transaction can be deleted from transaction history
 
-
-# ?. Comments
+# 5. Comments (6/10/20, two days)
 * Users can comment on expenses
    NOTE: Review how commenting works with friends
 * Ability to upload receipts as an image
 
+# 6. Production Readme(6/11/2020, 0.5 day)
 
-# ?. Bonus: Groups
+# BONUS:
+
+# 7. Bonus: Groups
 * Users will be able to create "groups" centered around trips, rent, etc.
 
 
-# ?. Bonus: Fake “checkout”
+# 8. Bonus: Fake “checkout”
