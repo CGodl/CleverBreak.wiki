@@ -16,22 +16,22 @@
 * Other `Users` can be credited or debited for expenses
 * Owe money to others
 
-# 4. Transaction History (6/08/20, two days)
+# 5. Transaction History (6/08/20, two days)
 * Keeps track of settled and unsettled expenses.
 * Individual transaction acts as snapshot of information added to `bill`
 * Transaction can be deleted from transaction history
 
-# 5. Comments (6/10/20, two days)
+# 6. Comments (6/10/20, two days)
 * Users can comment on expenses
    NOTE: Review how commenting works with friends
 * Ability to upload receipts as an image
 
-# 6. Production Readme(6/11/2020, 0.5 day)
+# 7. Production Readme(6/11/2020, 0.5 day)
 
 # BONUS:
 
-# 7. Bonus: Groups
+# 8. Bonus: Groups
 * Users will be able to create "groups" centered around trips, rent, etc.
 
 
-# 8. Bonus: Fake “checkout”
+# 9. Bonus: Fake “checkout”
