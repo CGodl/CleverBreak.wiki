@@ -3,11 +3,13 @@
 
 
 # ?. Friending
-* Users can invite (via email) potential friends to the site.
+* Users can invite (via email) potential friends to join the site.
 * Users can add and remove friends.
 
 # ?. Bills
 * Users can create bills
+* Tag others for bills
+* Owe money to others
 
 
 # ?. Transaction History
@@ -15,8 +17,8 @@
 
 
 # ?. Comments
-* Users can comment on bills.
-* Users can upload images, such as receipts, as c 
+* Can comment on expenses
+* Ability to upload receipts
 
 
 # ?. Bonus: Groups
