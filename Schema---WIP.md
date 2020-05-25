@@ -25,7 +25,7 @@
 | `text_body`| text        | not null
 
 
-`groups`
+# `groups`
 | Column Name| Data Type   |Details|
 | -----------| ----------- |--------
 | `id`       | integer     | not null, primary key
