@@ -23,3 +23,5 @@
 | `bill_id`  | integer     | not null, foreign key
 | `text_body`| text        | not null
 
+`Groups`
+
