@@ -6,7 +6,7 @@
 | `name`     | string        | not null
 | `password_digest` |string      | not null
 |`session_token` | string | not null, indexed
-| `group_id`     | integer|
+| `group_id`     | integer| foreign key
 | `created_at`   | datetime | not null
 | `updated_at`   | datetime | not null
 * `group_id` references `groups`
@@ -30,7 +30,7 @@
 | `author_id`| integer     | not null, foreign key
 | `bill_id`  | integer     | not null, foreign key
 | `text_body`| text        | not null
-| `group_id| integer |
+| `group_id| integer | foreign key
 | `created_at`   | datetime | not null
 | `updated_at`   | datetime | not null
 * `author_id` references `users`
