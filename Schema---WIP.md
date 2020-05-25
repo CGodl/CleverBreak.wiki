@@ -5,8 +5,11 @@
 | `email`        | string        | not null, unique, indexed
 | `username`     | string        | not null
 | `password_digest` |string      | not null
-|`session_token` | string 
+|`session_token` | string |
 | `group_id`     | integer      |
+| `created_at`   | datetime | not null
+| `updated_at`   | datetime | not null
+* `group_id` references `groups`
 
 # `bills`
 | Column Name| Data Type   |Details|
@@ -14,7 +17,7 @@
 | `id`       | integer     | not null, primary key 
 | `user_id`| integer     | not null, foreign key
 | `bill_id`  | integer     | not null, foreign key
-| ``| decimal        | not null
+| `cost`     | decimal     | not null
 
 # `comments`
 | Column Name| Data Type   |Details|
@@ -23,6 +26,17 @@
 | `author_id`| integer     | not null, foreign key
 | `bill_id`  | integer     | not null, foreign key
 | `text_body`| text        | not null
+* `author_id` references `users`
+* `bill_id` references `bills`
+
+# `friends`
+| Column Name| Data Type   |Details|
+| -----------| ----------- |--------
+| `id`       | integer     | not null, primary key 
+| `author_id`| integer     | not null, foreign key
+| `bill_id`  | integer     | not null, foreign key
+| `text_body`| text        | not null
+
 
 
 # `groups`
