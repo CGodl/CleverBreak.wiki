@@ -32,5 +32,4 @@
 ## 8. Groups
 * `Users` will be able to create `groups` centered around trips, rentals, and related activities.
 
-
 ## 9. Fake “checkout”
