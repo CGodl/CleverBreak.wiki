@@ -33,3 +33,4 @@
 * `Users` will be able to create `groups` centered around trips, rentals, and related activities.
 
 ## 9. Fake “checkout”
+* `Users` will be able to settle expenses using pseudo-currency mimicking actual dollars.
