@@ -6,31 +6,31 @@
 * Login required to access key features of website
 * `Users` are able to login/log out of website
 
-## 3. Friending (6/04/20, two days)
+## 3. Friending (6/03/20, one day)
 * `Users` can invite (via email) others to join the site
 * `Users` can add and remove `friends`
 
-## 4. Bills (6/06/20, two days)
+## 4. Bills (6/05/20, two days)
 * `Users` can record expenses aka `bills` 
 * A `bill` at minimum includes details covering purpose, `users` responsibility and date drafted
 * Other `users` can be credited or debited for expenses
 
-## 5. Transaction History (6/08/20, two days)
+## 5. Transaction History (6/07/20, two days)
 * Keeps track of settled and unsettled expenses.
 * Individual transaction acts as snapshot of information added to `bill`
 * Transaction can be deleted from transaction history
 
-## 6. Comments (6/10/20, two days)
+## 6. Comments (6/9/20, two days)
 * `Users` can make `comments` on expenses
    NOTE: Review how commenting works with friends
 * Ability to upload receipts as an image
 
-## 7. Production Readme(6/11/2020, 0.5 day)
+## 7. Production Readme(6/9/2020, 0.5 day)
 
 # BONUS:
 
-## 8. Bonus: Groups
+## 8. Groups
 * `Users` will be able to create `groups` centered around trips, rentals, and related activities.
 
 
-## 9. Bonus: Fake “checkout”
+## 9. Fake “checkout”
