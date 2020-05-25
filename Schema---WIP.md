@@ -40,11 +40,11 @@
 | -----------| ----------- |--------
 | `id`       | integer     | not null, primary key 
 | `author_id`| integer     | not null, foreign key
-| ``  | integer     | not null, foreign key
+| `friend_id`  | integer     | not null, foreign key
 | `created_at`   | datetime | not null
 | `updated_at`   | datetime | not null
-* `author_id` references `users`
-* `bill_id` references `bills`
+* `author_id` references `users` who originated friendship
+* `friend_id` references `users` who reciprocated friendship
 
 
 # `groups`
@@ -54,7 +54,7 @@
 | `author_id` | integer     | not null, foreign key
 | `created_at`   | datetime | not null
 | `updated_at`   | datetime | not null
-* `author_id` references `user` that created `group`
+* `author_id` references `users` that created `group`
 
 
 
