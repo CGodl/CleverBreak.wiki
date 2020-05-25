@@ -4,7 +4,7 @@
 ## 2. New account creation, login, and guest/demo login (6/02/20, two days)
 * Guest demo will require registration to the site
 * Login required to access key features of website
-* Users are able to login/log out of website
+* `Users` are able to login/log out of website
 
 ## 3. Friending (6/04/20, two days)
 * `Users` can invite (via email) others to join the site
@@ -12,9 +12,8 @@
 
 ## 4. Bills (6/06/20, two days)
 * `Users` can record expenses aka `bills` 
-* A `bill` at minimum includes details covering purpose, `User` responsibility and date drafted
-* Other `Users` can be credited or debited for expenses
-* Owe money to others
+* A `bill` at minimum includes details covering purpose, `users` responsibility and date drafted
+* Other `users` can be credited or debited for expenses
 
 ## 5. Transaction History (6/08/20, two days)
 * Keeps track of settled and unsettled expenses.
@@ -22,7 +21,7 @@
 * Transaction can be deleted from transaction history
 
 ## 6. Comments (6/10/20, two days)
-* Users can comment on expenses
+* `Users` can make `comments` on expenses
    NOTE: Review how commenting works with friends
 * Ability to upload receipts as an image
 
@@ -31,7 +30,7 @@
 # BONUS:
 
 ## 8. Bonus: Groups
-* `Users` will be able to create "groups" centered around trips, rentals, and related activities.
+* `Users` will be able to create `groups` centered around trips, rentals, and related activities.
 
 
 ## 9. Bonus: Fake “checkout”
