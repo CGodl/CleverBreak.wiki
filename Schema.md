@@ -17,11 +17,13 @@
 | `id`       | integer     | not null, primary key 
 | `author_id`| integer     | not null, foreign key
 | `bill_id`  | integer     | not null, foreign key
+| `history_id | integer | not null, foreign key
 | `cost`     | decimal     | not null
 | `created_at`   | datetime | not null
 | `updated_at`   | datetime | not null
 * `author_id` references `users`
 * `bill_id` references `bills`
+* `history_id` references transaction `history`
 
 # `comments`
 | Column Name| Data Type   |Details|
@@ -36,6 +38,14 @@
 * `author_id` references `users`
 * `bill_id` references `bills`
 * `group_id` references `groups`
+
+# `history`
+| Column Name| Data Type   |Details|
+| -----------| ----------- |--------
+| `id`       | integer     | not null, primary key 
+| `author_id`| integer     | not null, foreign key
+| `created_at`   | datetime | not null
+| `updated_at`   | datetime | not null
 
 # `friends`
 | Column Name| Data Type   |Details|
