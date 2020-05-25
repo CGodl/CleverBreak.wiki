@@ -3,7 +3,7 @@
 | -----------      | ----------- |--------
 | `id`         | integer         | not null, primary key 
 | `email`        | string        | not null, unique, indexed
-| `name`     | string        | not null,
+| `name`     | string        | not null
 | `password_digest` |string      | not null
 |`session_token` | string | not null, indexed
 | `group_id`     | integer|
@@ -30,10 +30,12 @@
 | `author_id`| integer     | not null, foreign key
 | `bill_id`  | integer     | not null, foreign key
 | `text_body`| text        | not null
+| `group_id| integer |
 | `created_at`   | datetime | not null
 | `updated_at`   | datetime | not null
 * `author_id` references `users`
 * `bill_id` references `bills`
+* `group_id` references `groups`
 
 # `friends`
 | Column Name| Data Type   |Details|
