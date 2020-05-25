@@ -31,6 +31,7 @@
 # BONUS:
 
 ## 8. Bonus: Groups
-* Users will be able to create "groups" centered around trips, rent, etc.
+* `Users` will be able to create "groups" centered around trips, rentals, and related activities.
+
 
 ## 9. Bonus: Fake “checkout”
