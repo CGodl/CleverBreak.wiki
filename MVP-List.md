@@ -1,3 +1,6 @@
+# CleverBreak
+CleverBreak is a clone of Splitwise that allows users to draft, keep track, and settle expenses with other users.
+
 ## 1. Heroku (6/01/20, one day)
 * CleverBreak will be hosted on Heroku
 
