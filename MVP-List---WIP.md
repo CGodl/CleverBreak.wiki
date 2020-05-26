@@ -22,7 +22,6 @@
 
 ## 6. Comments (6/9/20, two days)
 * `Users` can make `comments` on expenses
-   NOTE: Review how commenting works with friends
 * Ability to upload receipts as an image
 
 ## 7. Production Readme(6/9/2020, 0.5 day)
