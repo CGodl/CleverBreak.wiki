@@ -55,7 +55,7 @@
 * `author_id` references `users` that initiated friends listing
 * `friend_id` references `users` that accepted friends listing
 
-# `membership`
+# `memberships`
 | Column Name| Data Type   |Details|
 | -----------| ----------- |--------
 | `id`       | integer     | not null, primary key
