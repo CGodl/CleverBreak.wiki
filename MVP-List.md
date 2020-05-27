@@ -6,12 +6,15 @@ CleverBreak is a clone of Splitwise that allows users to draft, keep track, and 
 
 ## 2. New account creation, login, and guest/demo login (6/02/20, two days)
 * Guest demo will require registration to the site
-* Login required to access key features of website
+* Registration will require a name, email, and password
+* Login required to draft `bills`, add `friends`, join `groups`, or comment on `bills`
 * `Users` are able to login/log out of website
+
 
 ## 3. Friending (6/03/20, one day)
 * `Users` can invite (via email) others to join the site
 * `Users` can add and remove `friends`
+* Index of `friends` of `users` will be displayed while logged in
 
 ## 4. Bills (6/05/20, two days)
 * `Users` can record expenses aka `bills` 
