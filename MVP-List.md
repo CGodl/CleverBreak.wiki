@@ -14,7 +14,7 @@ CleverBreak is a clone of Splitwise that allows users to draft, keep track, and 
 ## 3. Friending (6/03/20, one day)
 * `Users` can invite (via email) others to join the site
 * `Users` can add and remove `friends`
-* Index of `friends` of `users` will be displayed while logged in
+* Index of `users` `friends` will be displayed while logged in
 
 ## 4. Bills (6/05/20, two days)
 * `Users` can record expenses aka `bills` 
