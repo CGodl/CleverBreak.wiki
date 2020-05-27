@@ -16,7 +16,6 @@
 | -----------| ----------- |--------
 | `id`       | integer     | not null, primary key 
 | `author_id`| integer     | not null, foreign key
-| `bill_id`  | integer     | not null, foreign key
 | `history_id` | integer | not null, foreign key
 | `group_id` | integer | foreign key
 | `cost`     | decimal     | not null
@@ -24,7 +23,6 @@
 | `created_at`   | datetime | not null
 | `updated_at`   | datetime | not null
 * `author_id` references `users`
-* `bill_id` references `bills`
 * `history_id` references transaction `history`
 * `group_id` references `groups`
 
@@ -34,13 +32,11 @@
 | `id`       | integer     | not null, primary key 
 | `author_id`| integer     | not null, foreign key
 | `bill_id`  | integer     | not null, foreign key
-| `group_id` | integer | foreign key
 | `text_body`| text        | not null
 | `created_at`   | datetime | not null
 | `updated_at`   | datetime | not null
 * `author_id` references `users`
 * `bill_id` references `bills`
-* `group_id` references `groups`
 
 # `history`
 | Column Name| Data Type   |Details|
@@ -66,7 +62,8 @@
 | Column Name| Data Type   |Details|
 | -----------| ----------- |--------
 | `id`       | integer     | not null, primary key
-| `author_id` | integer     | not null, foreign key
+| `author_id`| integer     | not null, foreign key
+| `title`    | integer     | not null
 | `created_at`   | datetime | not null
 | `updated_at`   | datetime | not null
 * `author_id` references `users` that created `group`
