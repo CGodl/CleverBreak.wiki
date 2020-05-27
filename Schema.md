@@ -6,10 +6,8 @@
 | `name`     | string        | not null
 | `password_digest` |string      | not null
 |`session_token` | string | not null, indexed
-| `group_id`     | integer| foreign key
 | `created_at`   | datetime | not null
 | `updated_at`   | datetime | not null
-* `group_id` references `groups`
 
 # `bills`
 | Column Name| Data Type   |Details|
@@ -56,6 +54,17 @@
 | `updated_at`   | datetime | not null
 * `author_id` references `users` that initiated friends listing
 * `friend_id` references `users` that accepted friends listing
+
+# `membership`
+| Column Name| Data Type   |Details|
+| -----------| ----------- |--------
+| `id`       | integer     | not null, primary key
+| `user_id`  | integer     | not null, foreign key
+| `group_id`    | integer     | not null, foreign key
+| `created_at`   | datetime | not null
+| `updated_at`   | datetime | not null
+* `user_id` references `users`
+* `group_id` references `groups`
 
 
 # `groups`
