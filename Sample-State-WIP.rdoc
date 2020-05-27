@@ -10,7 +10,7 @@
       },
       2: {
         id: 2,
-        email: benpep@yomail.com,
+        email: benpep@gmail.com,
         name: "Ben Pepper",
         group_id: [1]
         friend_id: [1]
@@ -39,6 +39,12 @@
         bill_id: 1,
         text_body: "I owe you nothing bud"
       }
+     groups: {
+       1: {
+        id: 1,
+        author_id: 1,
+        title: "Roadtrip 2019:
+     }
     }
   ui: {
     loading: true/false
