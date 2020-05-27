@@ -58,5 +58,5 @@
     settle_funds: true/false,
     add_friends: true/false,
   }
-  session: { currentUserId: 1 }
+  session: { current_user_id: 1 }
 }
