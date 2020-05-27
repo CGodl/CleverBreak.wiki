@@ -43,7 +43,7 @@
        1: {
         id: 1,
         author_id: 1,
-        title: "Roadtrip 2019:
+        title: "Roadtrip 2019"
      }
     }
   ui: {
