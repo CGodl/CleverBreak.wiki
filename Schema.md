@@ -20,6 +20,7 @@
 | `history_id` | integer | not null, foreign key
 | `group_id` | integer | foreign key
 | `cost`     | decimal     | not null
+| `description`| text| not null
 | `created_at`   | datetime | not null
 | `updated_at`   | datetime | not null
 * `author_id` references `users`
