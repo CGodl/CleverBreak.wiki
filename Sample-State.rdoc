@@ -12,22 +12,22 @@
         id: 2,
         email: benpep@gmail.com,
         name: "Ben Pepper",
-        group_id: [1]
-        friend_id: [1]
+        groupId: [1]
+        FriendId: [1]
       },
     }
     bills: {
       1: {
         id: 1,
-        author_id: 1,
-        group_id: [1],
+        authorId: 1,
+        groupId: [1],
         cost: 25.00
         description: "Gas money"
       },
       2: {
         id: 2,
-        author_id: 2,
-        group_id: [4],
+        authorId: 2,
+        groupId: [4],
         cost: 500.00
         description: "rent money"
       }
@@ -35,14 +35,14 @@
     comments: {
       1: {
         id: 1,
-        author_id: 2,
-        bill_id: 1,
-        text_body: "I owe you nothing bud"
+        authorId: 2,
+        billId: 1,
+        textBody: "I owe you nothing bud"
       }
      groups: {
        1: {
         id: 1,
-        author_id: 1,
+        authorId: 1,
         title: "Roadtrip 2019"
      }
     }
@@ -51,12 +51,12 @@
   },
   errors: {
     login: ["Whoops! We couldn’t find an account for that email address and password."],
-    null_input: ["Cannot submit form. Missing information"]
+    nullInput: ["Cannot submit form. Missing information"]
   },
   modal: {
-    new_bill: true/false,
-    settle_funds: true/false,
-    add_friends: true/false,
+    newBill: true/false,
+    settleFunds: true/false,
+    addFriends: true/false,
   }
-  session: { current_user_id: 1 }
+  session: { currentUserId: 1 }
 }
