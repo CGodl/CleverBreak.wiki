@@ -15,7 +15,6 @@ The following will render components between the NavBar and Footer:
 * `/login`
   * `/sessionForm`
 * `/dashboard`
-  * `history`
   * `billsIndex`
 * `billsIndex`
   * `bills/id`
