@@ -18,8 +18,8 @@ The following will render components between the NavBar and Footer:
   * `history`
   * `billsIndex`
 * `billsIndex`
-  * `bill/id`
-    * `bill/id/comments`
+  * `bills/id`
+    * `bills/id/comments`
 * `/groups`
   * `groups/history`
   * `groups/friendsIndex`
