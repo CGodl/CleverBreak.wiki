@@ -5,8 +5,8 @@
         id: 1,
         email: jsmith@yomail.com,
         name: "Joseph Smith",
-        group_id: [1, 4]
-        friend_id: [2]
+        groupId: [1, 4]
+        friendId: [2]
       },
       2: {
         id: 2,
