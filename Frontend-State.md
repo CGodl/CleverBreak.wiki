@@ -16,8 +16,14 @@ The following will render components between the NavBar and Footer:
   * `/sessionForm`
 * `/dashboard`
   * `history`
-  * `bills`
+  * `billsIndex`
+* `billsIndex`
+  * `bill/id`
+    * `bill/id/comments`
 * `/groups`
-  * `history`
-
+  * `groups/history`
+  * `groups/friendsIndex`
+* `/friendsIndex`
+  * `friends/id`
+    * `friends/id/bills`
 
