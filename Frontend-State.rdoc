@@ -1,8 +1,0 @@
-#Frontend Routes
-Main components:
-
-Root
-  App
-   NavBar
-   (main component goes here)
-   Footer
