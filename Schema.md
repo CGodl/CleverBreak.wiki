@@ -71,7 +71,7 @@
 | -----------| ----------- |--------
 | `id`       | integer     | not null, primary key
 | `bill_id`  | integer     | not null, foreign key
-| `user_id`    | integer     |
+| `user_id`    | integer     | foreign key
 | `created_at`   | datetime | not null
 | `updated_at`   | datetime | not null
 * `bill_id` references `bills`
