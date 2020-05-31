@@ -66,6 +66,18 @@
 * `user_id` references `users`
 * `group_id` references `groups`
 
+# `transactions`
+| Column Name| Data Type   |Details|
+| -----------| ----------- |--------
+| `id`       | integer     | not null, primary key
+| `bill_id`  | integer     | not null, foreign key
+| `user_id`    | integer     |
+| `created_at`   | datetime | not null
+| `updated_at`   | datetime | not null
+* `bill_id` references `bills`
+* `user_id` references `users` who received either a credited or debited expense
+
+
 
 # `groups`
 | Column Name| Data Type   |Details|
