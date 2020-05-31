@@ -11,9 +11,9 @@ The following will render components between the NavBar and Footer:
 * `/`
   * `Splash`
 * `/signup`
-  * `/sessionForm`
+  * `/signupForm`
 * `/login`
-  * `/sessionForm`
+  * `/loginForm`
 * `/dashboard`
   * `billsIndex`
 * `billsIndex`
