@@ -19,12 +19,14 @@ The following will render components between the NavBar and Footer:
 * `/users/userId`
   * `profileComponent`
 * `billsIndex`
-  * `bills/id`
+  * `billItems`
     * `bills/id/comments`
 * `/groups`
-  * `groups/history`
-  * `groups/friendsIndex`
+  * `groupsComponent`
+    * `groups/history`
+    * `groups/friendsIndex`
 * `/friendsIndex`
-  * `friends/id`
-    * `friends/id/bills`
+  * `friendsComponent`
+    * `friends/id`
+      * `friends/id/bills`
 
