@@ -17,7 +17,7 @@
 *  `GET` `api/bills/:id` -Gets a specified bill associated with the user
 *  `POST` `api/bills` - Posts bill
 *  `DELETE` `api/bills/:id` - Deletes bill at id
-*  `PATCH` `api/bills/:id` - Edits a bill at id 
+*  `PATCH` `api/bills/:id` - Edits a bill at id
 
 ## `comments`
 *  `GET` `api/bills/:bills_id/comments` - Gets a list of comments associated with a bill
